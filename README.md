@@ -1,0 +1,19 @@
+## Hi, I'm Rohan
+
+I build things that move, see and talk: robots, AR and voice agents.
+
+### Projects
+
+**[Bubble](https://github.com/YuyingChen-Design/Bubble-project-documentation-G7)**: a desktop companion robot with no face.
+It watches you through a webcam, recognises gestures (nod, head shake, a wave with or without a smile) and answers only through movement.
+Team of 3. I worked on gesture recognition and the ML pipeline (Wekinator), the user journey, the animation design, iterating on the mechanism design, and the documentation.
+*Processing · Wekinator · OSC · servos*
+
+**[Blowfish](https://github.com/Rio-Lai/blowfish)**: AR "X-ray vision", built at Imperial AI Hack 2026.
+Look at an object, watch it explode into its parts, and ask a voice tutor about it.
+I built the voice side: the ElevenLabs voice agent, the "Hey Blowfish" wake word with a noisy-room fallback, the guided tour, and object identification with a parts list.
+*TypeScript · ElevenLabs · Claude API · Vite*
+
+### Tools
+
+Python · TypeScript · C · Processing · Flask · SQL · Git
