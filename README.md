@@ -4,9 +4,8 @@ I build things that move, see and talk: robots, AR and voice agents.
 
 ### Projects
 
-**[Bubble](https://github.com/YuyingChen-Design/Bubble-project-documentation-G7)**: a desktop companion robot with no face.
-It watches you through a webcam, recognises gestures (nod, head shake, a wave with or without a smile) and answers only through movement.
-Team of 3. I worked on gesture recognition and the ML pipeline (Wekinator), the user journey, the animation design, iterating on the mechanism design, and the documentation.
+**[Bubble](https://github.com/YuyingChen-Design/Bubble-project-documentation-G7)**: A faceless desktop companion.
+It watches you through a webcam, recognises gestures (nod, head shake, a wave with or without a smile) and answers only through movement. Our team of 3 wanted to explore expressing emotion, feeling connection with something that does not have human features eg.eyes. I worked on gesture recognition and the ML pipeline (Wekinator), the user journey, the animation design, iterating on the mechanism design and CAD, and the documentation.
 *Processing · Wekinator · OSC · servos*
 
 **[Blowfish](https://github.com/Rio-Lai/blowfish)**: AR "X-ray vision", built at Imperial AI Hack 2026.
