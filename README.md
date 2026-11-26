@@ -14,6 +14,10 @@ Look at an object, watch it explode into its parts, and ask a voice tutor about 
 I built the voice side: the ElevenLabs voice agent, the "Hey Blowfish" wake word with a noisy-room fallback, the guided tour, and object identification with a parts list.
 *TypeScript · ElevenLabs · Claude API · Vite*
 
+[![Watch the Blowfish demo](https://img.youtube.com/vi/VLDN8DL5tLM/hqdefault.jpg)](https://www.youtube.com/watch?v=VLDN8DL5tLM)
+
+▶️ [Watch the demo on YouTube](https://www.youtube.com/watch?v=VLDN8DL5tLM)
+
 ### Tools
 
 Python · TypeScript · C · Processing · Flask · SQL · Git
