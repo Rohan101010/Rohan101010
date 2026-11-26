@@ -1,6 +1,6 @@
 ## Hi, I'm Rohan
 
-I build things that move, see and talk: robots, AR and voice agents.
+I like building cool stuff, here are some projects I have worked on:
 
 ### Projects
 
